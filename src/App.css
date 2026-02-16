@@ -1,0 +1,198 @@
+/* Переменные для легкой смены цветов */
+:root {
+  --purple-dark: #4B2995;
+  --purple: #8047F8;
+  --purple-light: #EBE5F9;
+  --yellow-dark: #C47F17;
+  --yellow: #DBAC2C;
+  --yellow-light: #F1E9C9;
+  --base-title: #272221;
+  --base-subtitle: #403937;
+  --base-card: #F3F2F2;
+  --background: #FAFAFA;
+}
+
+body {
+  background-color: var(--background);
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 32px 10%;
+  background: var(--background);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.location-tag {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: var(--purple-light);
+  color: var(--purple-dark);
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.cart-btn {
+  background: var(--yellow-light);
+  padding: 8px;
+  border-radius: 6px;
+  position: relative;
+  border: none;
+  cursor: pointer;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background: var(--yellow-dark);
+  color: white;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* Coffee Card */
+.coffee-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 40px 32px;
+  padding: 50px 0;
+}
+
+.coffee-card {
+  background: var(--base-card);
+  border-radius: 6px 36px;
+  padding: 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.2s;
+}
+
+.coffee-card:hover {
+  transform: translateY(-5px);
+}
+
+.coffee-img {
+  width: 120px;
+  margin-top: -40px;
+  margin-bottom: 12px;
+}
+
+.tag {
+  background: var(--yellow-light);
+  color: var(--yellow-dark);
+  padding: 4px 8px;
+  border-radius: 100px;
+  font-size: 10px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.coffee-title {
+  font-family: 'Baloo 2', cursive;
+  font-size: 20px;
+  color: var(--base-title);
+  margin: 16px 0 8px;
+}
+
+.coffee-desc {
+  font-size: 14px;
+  color: #8D8686;
+  margin-bottom: 33px;
+}
+
+.card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.price {
+  color: var(--base-subtitle);
+  font-size: 14px;
+}
+
+.price strong {
+  font-size: 24px;
+  font-family: 'Baloo 2', cursive;
+}
+
+.buy-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.buy-btn {
+  background: var(--purple-dark);
+  border: none;
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+/* Modal Profile */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.modal-content input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #E6E5E5;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.confirm-btn {
+  width: 100%;
+  background: var(--yellow);
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
